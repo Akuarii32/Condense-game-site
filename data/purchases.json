@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "user_id": 5,
+    "game_id": 1,
+    "code": "FORE-DEMO-0001",
+    "price_cents": 1499,
+    "fee_cents": 300,
+    "earnings_cents": 1199,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 2,
+    "user_id": 5,
+    "game_id": 2,
+    "code": "STAR-DEMO-0001",
+    "price_cents": 999,
+    "fee_cents": 200,
+    "earnings_cents": 799,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 3,
+    "user_id": 5,
+    "game_id": 7,
+    "code": "LANT-DEMO-0001",
+    "price_cents": 0,
+    "fee_cents": 0,
+    "earnings_cents": 0,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 4,
+    "user_id": 6,
+    "game_id": 1,
+    "code": "FORE-DEMO-0002",
+    "price_cents": 1499,
+    "fee_cents": 300,
+    "earnings_cents": 1199,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 5,
+    "user_id": 6,
+    "game_id": 3,
+    "code": "TEAT-DEMO-0001",
+    "price_cents": 750,
+    "fee_cents": 150,
+    "earnings_cents": 600,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 6,
+    "user_id": 6,
+    "game_id": 4,
+    "code": "FOXQ-DEMO-0001",
+    "price_cents": 1200,
+    "fee_cents": 240,
+    "earnings_cents": 960,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 7,
+    "user_id": 7,
+    "game_id": 1,
+    "code": "FORE-DEMO-0003",
+    "price_cents": 1499,
+    "fee_cents": 300,
+    "earnings_cents": 1199,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 8,
+    "user_id": 7,
+    "game_id": 8,
+    "code": "PAPE-DEMO-0001",
+    "price_cents": 699,
+    "fee_cents": 140,
+    "earnings_cents": 559,
+    "date": "2026-10-01"
+  },
+  {
+    "id": 9,
+    "user_id": 1,
+    "game_id": 3,
+    "code": "TEAT-DEMO-0002",
+    "price_cents": 750,
+    "fee_cents": 150,
+    "earnings_cents": 600,
+    "date": "2026-12-03"
+  },
+  {
+    "id": 10,
+    "user_id": 5,
+    "game_id": 9,
+    "code": "GTA6-1234-6767",
+    "price_cents": 0,
+    "fee_cents": 0,
+    "earnings_cents": 0,
+    "date": "2026-12-03"
+  }
+]

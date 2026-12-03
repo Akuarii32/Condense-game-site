@@ -1,0 +1,225 @@
+[
+  {
+    "id": 1,
+    "title": "Forest Cottage",
+    "tagline": "A cozy woodland life-sim. Forage, craft, and make friends.",
+    "description": "Settle into a little cottage at the edge of an enchanted forest. Forage mushrooms, craft furniture and slowly befriend the animals who live between the trees. No timers, no fail states.",
+    "redeem_url": "https://example.com/games/forest-cottage",
+    "codes": [
+      "FORE-DEMO-0004",
+      "FORE-DEMO-0005",
+      "FORE-DEMO-0006",
+      "FORE-DEMO-0007",
+      "FORE-DEMO-0008",
+      "FORE-DEMO-0009",
+      "FORE-DEMO-0010"
+    ],
+    "price_cents": 1499,
+    "genres": [
+      "Cozy",
+      "Adventure"
+    ],
+    "cover": "cover-1",
+    "developer_id": 1,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 2,
+    "title": "Star Gazing",
+    "tagline": "Climb a quiet hill, point your telescope, and listen to the night.",
+    "description": "Follow a young stargazer through a summer of clear skies. Each night you chart new constellations while villagers share their stories. Short, calm and emotional.",
+    "redeem_url": "https://example.com/games/star-gazing",
+    "codes": [
+      "STAR-DEMO-0002",
+      "STAR-DEMO-0003",
+      "STAR-DEMO-0004",
+      "STAR-DEMO-0005",
+      "STAR-DEMO-0006",
+      "STAR-DEMO-0007",
+      "STAR-DEMO-0008",
+      "STAR-DEMO-0009",
+      "STAR-DEMO-0010"
+    ],
+    "price_cents": 999,
+    "genres": [
+      "Chill",
+      "Adventure"
+    ],
+    "cover": "cover-2",
+    "developer_id": 4,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 3,
+    "title": "Tea & Tides",
+    "tagline": "Run a seaside tea shop where every order is a tiny puzzle.",
+    "description": "Blend teas for customers washed in by the tide. Each cup is a small puzzle about flavour, weather and mood. Unlock recipes and decorate the shop.",
+    "redeem_url": "https://example.com/games/tea-and-tides",
+    "codes": [
+      "TEAT-DEMO-0003",
+      "TEAT-DEMO-0004",
+      "TEAT-DEMO-0005",
+      "TEAT-DEMO-0006",
+      "TEAT-DEMO-0007",
+      "TEAT-DEMO-0008",
+      "TEAT-DEMO-0009",
+      "TEAT-DEMO-0010"
+    ],
+    "price_cents": 750,
+    "genres": [
+      "Cozy",
+      "Chill",
+      "Puzzle"
+    ],
+    "cover": "cover-3",
+    "developer_id": 3,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 4,
+    "title": "Fox Quest",
+    "tagline": "A fox, a lost lantern, and a pixel-art world full of secrets.",
+    "description": "A classic top-down RPG with modern comforts. Explore ruins, recruit unlikely allies and uncover why the forest lights went out. Hand-drawn pixel art and a chiptune soundtrack.",
+    "redeem_url": "https://example.com/games/fox-quest",
+    "codes": [
+      "FOXQ-DEMO-0002",
+      "FOXQ-DEMO-0003",
+      "FOXQ-DEMO-0004",
+      "FOXQ-DEMO-0005",
+      "FOXQ-DEMO-0006",
+      "FOXQ-DEMO-0007",
+      "FOXQ-DEMO-0008",
+      "FOXQ-DEMO-0009",
+      "FOXQ-DEMO-0010"
+    ],
+    "price_cents": 1200,
+    "genres": [
+      "RPG",
+      "Pixel Art",
+      "Adventure"
+    ],
+    "cover": "cover-4",
+    "developer_id": 2,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 5,
+    "title": "Timsider",
+    "tagline": "Wander a sleepy forest and find out what the stump is hiding.",
+    "description": "A tiny exploration game about curiosity. There is one forest, one mystery, and about ninety minutes of wandering.",
+    "redeem_url": "https://example.com/games/timsider",
+    "codes": [
+      "TIMS-DEMO-0001",
+      "TIMS-DEMO-0002",
+      "TIMS-DEMO-0003",
+      "TIMS-DEMO-0004",
+      "TIMS-DEMO-0005",
+      "TIMS-DEMO-0006",
+      "TIMS-DEMO-0007",
+      "TIMS-DEMO-0008",
+      "TIMS-DEMO-0009",
+      "TIMS-DEMO-0010"
+    ],
+    "price_cents": 599,
+    "genres": [
+      "Chill",
+      "Adventure"
+    ],
+    "cover": "cover-5",
+    "developer_id": 4,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 6,
+    "title": "Foll Green",
+    "tagline": "A mushroom hopper with a big heart and bigger jumps.",
+    "description": "Bounce between giant mushrooms, glide through spore clouds and help a grumpy forest recover its colour. A gentle platformer with generous checkpoints.",
+    "redeem_url": "https://example.com/games/foll-green",
+    "codes": [
+      "FOLL-DEMO-0001",
+      "FOLL-DEMO-0002",
+      "FOLL-DEMO-0003",
+      "FOLL-DEMO-0004",
+      "FOLL-DEMO-0005",
+      "FOLL-DEMO-0006",
+      "FOLL-DEMO-0007",
+      "FOLL-DEMO-0008",
+      "FOLL-DEMO-0009",
+      "FOLL-DEMO-0010"
+    ],
+    "price_cents": 1199,
+    "genres": [
+      "Cozy",
+      "Pixel Art"
+    ],
+    "cover": "cover-5",
+    "developer_id": 3,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 7,
+    "title": "Lantern Maze",
+    "tagline": "A free little puzzle game about carrying light through the dark.",
+    "description": "Guide a lantern through 30 hand-made mazes. Free, short and perfect for a coffee break.",
+    "redeem_url": "https://example.com/games/lantern-maze",
+    "codes": [],
+    "price_cents": 0,
+    "genres": [
+      "Puzzle",
+      "Chill"
+    ],
+    "cover": "cover-2",
+    "developer_id": 1,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "id": 8,
+    "title": "Paper Skies",
+    "tagline": "Fold, glide and drift through a city made of paper.",
+    "description": "A floaty, forgiving platformer in a world of folded paper. Collect origami cranes and unlock new ways to glide.",
+    "redeem_url": "https://example.com/games/paper-skies",
+    "codes": [
+      "PAPE-DEMO-0002",
+      "PAPE-DEMO-0003",
+      "PAPE-DEMO-0004",
+      "PAPE-DEMO-0005",
+      "PAPE-DEMO-0006",
+      "PAPE-DEMO-0007",
+      "PAPE-DEMO-0008",
+      "PAPE-DEMO-0009",
+      "PAPE-DEMO-0010"
+    ],
+    "price_cents": 699,
+    "genres": [
+      "Pixel Art",
+      "Chill"
+    ],
+    "cover": "cover-6",
+    "developer_id": 2,
+    "featured": false,
+    "created": "2026-09-10"
+  },
+  {
+    "title": "GTA 6",
+    "tagline": "GTA 6",
+    "description": "GTA 6 - the real web version fr",
+    "redeem_url": "https://grandtheftgta.com",
+    "price_cents": 0,
+    "genres": [
+      "RPG"
+    ],
+    "cover": "cover-1",
+    "id": 9,
+    "codes": [],
+    "developer_id": 1,
+    "featured": true,
+    "created": "2026-12-03"
+  }
+]

@@ -1,0 +1,40 @@
+{# Reusable pieces for forms. Every input has a <label for> and an error message linked with aria-describedby. #}
+
+{% macro text_field(name, label, errors, values, type="text", hint="") %}
+<div class="field">
+  <label for="{{ name }}">{{ label }}</label>
+  <input type="{{ type }}" id="{{ name }}" name="{{ name }}"
+         {% if type != "password" %}value="{{ values.get(name, '') }}"{% endif %}
+         aria-describedby="{% if hint %}{{ name }}-hint {% endif %}{{ name }}-error"
+         {% if errors.get(name) %}aria-invalid="true" autofocus{% endif %}>
+  {% if hint %}<p class="hint" id="{{ name }}-hint">{{ hint }}</p>{% endif %}
+  <p class="error" id="{{ name }}-error">{{ errors.get(name, '') }}</p>
+</div>
+{% endmacro %}
+
+{% macro textarea_field(name, label, errors, values, rows=5, hint="") %}
+<div class="field">
+  <label for="{{ name }}">{{ label }}</label>
+  <textarea id="{{ name }}" name="{{ name }}" rows="{{ rows }}"
+            aria-describedby="{% if hint %}{{ name }}-hint {% endif %}{{ name }}-error"
+            {% if errors.get(name) %}aria-invalid="true" autofocus{% endif %}>{{ values.get(name, '') }}</textarea>
+  {% if hint %}<p class="hint" id="{{ name }}-hint">{{ hint }}</p>{% endif %}
+  <p class="error" id="{{ name }}-error">{{ errors.get(name, '') }}</p>
+</div>
+{% endmacro %}
+
+{# A group of radio buttons. "options" is a list of (value, text) pairs. #}
+{% macro radio_group(name, legend, options, errors, values) %}
+<fieldset aria-describedby="{{ name }}-error">
+  <legend>{{ legend }}</legend>
+  {% for value, text in options %}
+    <label class="radio-label">
+      <input type="radio" name="{{ name }}" value="{{ value }}"
+             {% if values.get(name)|string == value|string %}checked{% endif %}
+             {% if errors.get(name) and loop.first %}aria-invalid="true" autofocus{% endif %}>
+      {{ text }}
+    </label>
+  {% endfor %}
+  <p class="error" id="{{ name }}-error">{{ errors.get(name, '') }}</p>
+</fieldset>
+{% endmacro %}

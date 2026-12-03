@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}IndieMarket{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <a class="logo" href="{{ url_for('home') }}">IndieMarket</a>
+    <nav aria-label="Main">
+      <a href="{{ url_for('home') }}"{% if request.endpoint == 'home' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ url_for('community') }}"{% if request.endpoint == 'community' %} aria-current="page"{% endif %}>Community</a>
+      {% if current_user %}
+        <a href="{{ url_for('library') }}"{% if request.endpoint == 'library' %} aria-current="page"{% endif %}>My library</a>
+        {% if current_user.role == 'developer' %}
+          <a href="{{ url_for('dashboard') }}"{% if request.endpoint == 'dashboard' %} aria-current="page"{% endif %}>Developer dashboard</a>
+        {% endif %}
+      {% endif %}
+    </nav>
+    <div id="auth-links">
+      {% if current_user %}
+        <strong>{{ current_user.name }}</strong>
+        <form method="post" action="{{ url_for('logout') }}">
+          <button type="submit" class="outline">Log out</button>
+        </form>
+      {% else %}
+        <a href="{{ url_for('login') }}">Log in</a>
+        <a class="button" href="{{ url_for('register') }}">Get started</a>
+      {% endif %}
+    </div>
+  </header>
+
+  <main id="main">
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="notice" role="status">
+          {% for message in messages %}<p>{{ message }}</p>{% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <p>IndieMarket &middot; SOEN 287 course project &middot; Purchases are a demo, no payment is taken.</p>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

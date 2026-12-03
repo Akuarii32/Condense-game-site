@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_fields.html" import text_field, radio_group %}
+{% block title %}Create an account | IndieMarket{% endblock %}
+
+{% block content %}
+<div class="form-box">
+  <h1>Create your account</h1>
+  <form method="post" action="{{ url_for('register') }}" novalidate>
+    {{ radio_group("role", "I want to", [("player", "Play games"), ("developer", "Publish games")], errors, values) }}
+    {{ text_field("name", "Display name", errors, values) }}
+    {{ text_field("email", "Email", errors, values, type="email") }}
+    {{ text_field("password", "Password", errors, values, type="password",
+                  hint="At least 8 characters, with a letter and a number.") }}
+    {{ text_field("confirm", "Confirm password", errors, values, type="password") }}
+    <button type="submit">Create account</button>
+  </form>
+  <p>Already have an account? <a href="{{ url_for('login') }}">Log in</a></p>
+</div>
+{% endblock %}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "game_id": 1,
+    "user_id": 5,
+    "rating": 5,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "So relaxing. I played it all weekend.",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 2,
+    "game_id": 2,
+    "user_id": 5,
+    "rating": 4,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 3,
+    "game_id": 7,
+    "user_id": 5,
+    "rating": 5,
+    "difficulty": "Too easy",
+    "recommend": "Yes",
+    "comment": "Great free game.",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 4,
+    "game_id": 1,
+    "user_id": 6,
+    "rating": 5,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "Please add a winter update!",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 5,
+    "game_id": 3,
+    "user_id": 6,
+    "rating": 4,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "Lovely little puzzles.",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 6,
+    "game_id": 4,
+    "user_id": 6,
+    "rating": 3,
+    "difficulty": "Too hard",
+    "recommend": "No",
+    "comment": "Beautiful art but the combat is tough.",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 7,
+    "game_id": 1,
+    "user_id": 7,
+    "rating": 4,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "",
+    "date": "2026-10-03"
+  },
+  {
+    "id": 8,
+    "game_id": 8,
+    "user_id": 7,
+    "rating": 5,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "Floaty and fun.",
+    "date": "2026-10-03"
+  },
+  {
+    "rating": 5,
+    "difficulty": "Just right",
+    "recommend": "Yes",
+    "comment": "best game",
+    "id": 9,
+    "game_id": 9,
+    "user_id": 5,
+    "date": "2026-12-03"
+  }
+]

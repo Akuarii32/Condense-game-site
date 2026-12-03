@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Moss & Lantern Studio",
+    "email": "moss@indiemarket.test",
+    "role": "developer",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-01"
+  },
+  {
+    "id": 2,
+    "name": "Daniele Rossi",
+    "email": "daniele@indiemarket.test",
+    "role": "developer",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-01"
+  },
+  {
+    "id": 3,
+    "name": "Pixel Hearth",
+    "email": "hearth@indiemarket.test",
+    "role": "developer",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-01"
+  },
+  {
+    "id": 4,
+    "name": "Nightowl Games",
+    "email": "nightowl@indiemarket.test",
+    "role": "developer",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-01"
+  },
+  {
+    "id": 5,
+    "name": "Alex",
+    "email": "alex@indiemarket.test",
+    "role": "player",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-05"
+  },
+  {
+    "id": 6,
+    "name": "Sam",
+    "email": "sam@indiemarket.test",
+    "role": "player",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-05"
+  },
+  {
+    "id": 7,
+    "name": "Jordan",
+    "email": "jordan@indiemarket.test",
+    "role": "player",
+    "password_hash": "scrypt:32768:8:1$wsRb5NYkPMVS99W2$0d0a26cc9b02b2ae2dd7813dba1820f198f7d2679db4129a50a6697e0ece163c694dedf0115644cc35ada07ed9288d23bdae7f6b7164b05334963cdedde0c21a",
+    "created": "2026-09-05"
+  }
+]

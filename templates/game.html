@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% from "_fields.html" import textarea_field, radio_group %}
+{% block title %}{{ game.title }} | IndieMarket{% endblock %}
+
+{% block content %}
+<article class="game-detail">
+  <div class="cover {{ game.cover }}" aria-hidden="true"></div>
+  <div>
+    <h1>{{ game.title }}</h1>
+    <p>by {{ developer }}</p>
+    <p>{% for genre in game.genres %}<span class="tag">{{ genre }}</span>{% endfor %}</p>
+    <p class="price">{{ game.price_cents|price }}</p>
+    {% if average %}<p>Average rating: {{ average }} / 5 ({{ reviews|length }} review{{ "s" if reviews|length != 1 }})</p>{% endif %}
+
+    {% if is_owner %}
+      <p><a class="button outline" href="{{ url_for('edit_game', game_id=game.id) }}">Edit your game</a></p>
+      <p class="hint">Access codes left in stock: {{ codes_left }}</p>
+    {% elif owned %}
+      <p><strong>You own this game.</strong></p>
+      <div class="code-box">
+        <p>Your access code</p>
+        <p><code id="my-code">{{ my_code }}</code></p>
+      </div>
+      {% if game.redeem_url %}
+        <p><a class="button" href="{{ game.redeem_url }}" target="_blank" rel="noopener noreferrer">Redeem it on the store</a></p>
+        <p class="hint">Opens the developer's store page in a new tab. Enter your code there.</p>
+      {% endif %}
+    {% elif codes_left == 0 %}
+      <p><strong>Sold out</strong></p>
+      <p class="hint">The developer has no access codes left right now.</p>
+    {% elif current_user %}
+      <form method="post" action="{{ url_for('buy', game_id=game.id) }}">
+        <button type="submit">Buy now &middot; {{ game.price_cents|price }}</button>
+      </form>
+    {% else %}
+      <p><a class="button" href="{{ url_for('login') }}">Log in to buy</a></p>
+    {% endif %}
+  </div>
+</article>
+
+<section aria-labelledby="about-title">
+  <h2 id="about-title">About this game</h2>
+  <p><strong>{{ game.tagline }}</strong></p>
+  <p>{{ game.description }}</p>
+</section>
+
+<section aria-labelledby="feedback-title">
+  <h2 id="feedback-title">Player feedback</h2>
+
+  {% if owned and not reviewed %}
+  <div class="form-box wide">
+    <h3>Leave feedback</h3>
+    <form method="post" action="{{ url_for('submit_review', game_id=game.id) }}" novalidate>
+      {{ radio_group("rating", "Rating", [("1","1"),("2","2"),("3","3"),("4","4"),("5","5")], errors, values) }}
+      {{ radio_group("difficulty", "How difficult was it?", difficulty_options, errors, values) }}
+      {{ radio_group("recommend", "Would you recommend it?", [("Yes","Yes"),("No","No")], errors, values) }}
+      {{ textarea_field("comment", "Comment (optional)", errors, values, rows=3) }}
+      <button type="submit">Submit feedback</button>
+    </form>
+  </div>
+  {% elif current_user and not owned and not is_owner %}
+    <p class="hint">Only players who own the game can leave feedback.</p>
+  {% endif %}
+
+  {% for review in reviews %}
+    <article class="review">
+      <p><strong>{{ review.author }}</strong> &middot; {{ review.rating }} / 5 &middot; {{ review.date }}</p>
+      <p>Difficulty: {{ review.difficulty }} &middot; Recommends: {{ review.recommend }}</p>
+      {% if review.comment %}<p>{{ review.comment }}</p>{% endif %}
+    </article>
+  {% else %}
+    <p>No feedback yet.</p>
+  {% endfor %}
+</section>
+{% endblock %}

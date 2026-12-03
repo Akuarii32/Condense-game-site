@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "title": "Welcome to IndieMarket!",
+    "body": "Hi everyone, we just launched Forest Cottage here. Happy to answer any questions about how we built it.",
+    "date": "2026-10-05"
+  },
+  {
+    "id": 2,
+    "user_id": 5,
+    "title": "Looking for cozy games with great music",
+    "body": "I loved Star Gazing and Tea & Tides. Any recommendations for something similar?",
+    "date": "2026-10-05"
+  }
+]

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "_fields.html" import text_field, textarea_field, radio_group %}
+{% block title %}{{ "Edit game" if game else "Publish a game" }} | IndieMarket{% endblock %}
+
+{% block content %}
+<div class="form-box wide">
+  <h1>{{ "Edit " ~ game.title if game else "Publish a game" }}</h1>
+  <form method="post" novalidate
+        action="{{ url_for('edit_game', game_id=game.id) if game else url_for('new_game') }}">
+    {{ text_field("title", "Title", errors, values) }}
+    {{ text_field("tagline", "Tagline (one short line)", errors, values) }}
+    {{ textarea_field("description", "Description", errors, values, rows=6, hint="At least 20 characters.") }}
+    {{ text_field("redeem_url", "Store page where codes are redeemed", errors, values, type="url",
+                  hint="For example your Steam or itch.io page. Buyers are sent here to enter their code. Must start with http:// or https://") }}
+    {% set codes_hint = "Codes from your store, one per line (letters, numbers and dashes). Each code is sold once." %}
+    {% if game %}{% set codes_hint = codes_hint ~ " Codes left in stock: " ~ codes_left ~ "." %}{% endif %}
+    {{ textarea_field("codes", "Add more access codes (optional)" if game else "Access codes", errors, values, rows=5, hint=codes_hint) }}
+    {{ text_field("price", "Price in dollars", errors, values, hint="Use 0 for a free game.") }}
+
+    <fieldset aria-describedby="genres-error">
+      <legend>Genres (choose 1 to 3)</legend>
+      {% for genre in genres %}
+        <label class="radio-label">
+          <input type="checkbox" name="genres" value="{{ genre }}"
+                 {% if genre in values.get('genres', []) %}checked{% endif %}
+                 {% if errors.get('genres') and loop.first %}aria-invalid="true" autofocus{% endif %}>
+          {{ genre }}
+        </label>
+      {% endfor %}
+      <p class="error" id="genres-error">{{ errors.get('genres', '') }}</p>
+    </fieldset>
+
+    {{ radio_group("cover", "Cover colour", cover_options, errors, values) }}
+
+    <button type="submit">{{ "Save changes" if game else "Publish" }}</button>
+    <a class="button outline" href="{{ url_for('dashboard') }}">Cancel</a>
+  </form>
+</div>
+{% endblock %}

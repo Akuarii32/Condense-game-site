@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}My library | IndieMarket{% endblock %}
+
+{% block content %}
+<h1>My library</h1>
+{% if owned %}
+  <div class="game-grid">
+    {% for item in owned %}
+      <article class="card">
+        <div class="cover {{ item.game.cover }}" aria-hidden="true"></div>
+        <h3><a href="{{ url_for('game_page', game_id=item.game.id) }}">{{ item.game.title }}</a></h3>
+        <p>Bought on {{ item.date }}</p>
+        <p>Your code: <code>{{ item.code }}</code></p>
+        {% if item.game.redeem_url %}
+          <p><a class="button" href="{{ item.game.redeem_url }}" target="_blank" rel="noopener noreferrer">Redeem it on the store</a></p>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>You do not own any games yet. <a href="{{ url_for('home') }}">Browse the games</a>.</p>
+{% endif %}
+{% endblock %}

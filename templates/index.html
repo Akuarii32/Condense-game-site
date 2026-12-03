@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}IndieMarket: discover indie games{% endblock %}
+
+{% block content %}
+{% if featured %}
+<section class="hero" aria-labelledby="featured-title">
+  <div class="cover {{ featured.cover }}" aria-hidden="true"></div>
+  <div>
+    <p><strong>Featured Game</strong></p>
+    <h1 id="featured-title">{{ featured.title }}</h1>
+    <p>{{ featured.tagline }}</p>
+    <p><span class="badge">Game of the Month</span></p>
+    <p><a class="button" href="{{ url_for('game_page', game_id=featured.id) }}">View game &middot; {{ featured.price_cents|price }}</a></p>
+  </div>
+</section>
+{% else %}
+<h1>Welcome to IndieMarket</h1>
+<p>There are no games yet. Developers can sign up and publish the first one!</p>
+{% endif %}
+
+<section aria-labelledby="gems-title">
+  <h2 id="gems-title">Discover Indie Gems</h2>
+
+  <div class="controls">
+    <div class="field">
+      <label for="search">Search by title or developer</label>
+      <input type="search" id="search">
+    </div>
+    <form id="describe-form" class="field">
+      <label for="describe">Describe what you want to play</label>
+      <input type="text" id="describe" placeholder="something calm and cozy">
+      <button type="submit">Find games</button>
+    </form>
+  </div>
+
+  <div id="genre-buttons" class="chips" role="group" aria-label="Filter by genre">
+    <button type="button" class="chip" data-genre="All" aria-pressed="true">All</button>
+    {% for genre in genres %}
+      <button type="button" class="chip" data-genre="{{ genre }}" aria-pressed="false">{{ genre }}</button>
+    {% endfor %}
+  </div>
+
+  <p id="result-message" role="status" aria-live="polite">Loading games...</p>
+  <div id="game-grid" class="game-grid"></div>
+  <noscript><p class="notice">The game list needs JavaScript. Please turn it on.</p></noscript>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}
