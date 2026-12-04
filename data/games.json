@@ -217,7 +217,7 @@
     ],
     "cover": "cover-1",
     "id": 9,
-    "codes": [code-1234],
+    "codes": ["code-1234"],
     "developer_id": 1,
     "featured": true,
     "created": "2026-12-03"
