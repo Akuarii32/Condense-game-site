@@ -1,5 +1,7 @@
 # IndieMarket
 
+### Vercel url: https://condense-game-site.vercel.app/
+
 SOEN 287 project: A marketplace where indie game developers publish games and players find, buy and review them.
 Back end: Python and Flask. Front end: HTML, CSS and a little JavaScript.
 
